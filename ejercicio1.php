@@ -2,18 +2,54 @@
     #CULMINAR LA LÓGICA PARA OBTENER EL DÍA
     $dia= $_GET['cbxdia'];
     $dia_sel="";
+    $hora="";
     $prof1="";
     $curso1="";
+    $entorno="";
+    $ambiente="";
     switch($dia){
         case 1:
             $dia_sel="Lunes";
+            $hora="1:30 - 5:30";
+            $prof1="Luigui Victor Colque Carcausto";
+            $curso1="BACKEND DEVELOPER WEB - LAB";
+            $entorno="Presencial";
+            $ambiente="Aula 204";
+        break;
+        case 2:
+            $dia_sel="Martes";
+            $hora="1:30 - 5:30";
+            $prof1="Luigui Victor Colque Carcausto";
+            $curso1="BACKEND DEVELOPER WEB - LAB";
+            $entorno="Presencial";
+            $ambiente="Aula 204";
+        break;
+        case 3:
+            $dia_sel="Miéroles";
+            $hora="4:30 - 6:00";
+            $prof1="Joselin Mamani Bellido";
+            $curso1="TECNICAS DE LA COMUNICACIÓN";
+            $entorno="Virtual";
+            $ambiente="Microsoft Teams";
         break;
         case 4:
             $dia_sel="Jueves";
-            $prof1="Jesús";
+            $hora="1:30 - 5:30";
+            $prof1="Jesús Romero Villanueva";
             $curso1="BACKEND DEVELOPER WEB - TEC";
+            $entorno="Presencial";
+            $ambiente="Aula 307";
+        break;
+        case 5:
+            $dia_sel="Viernes";
+            $hora="---";
+            $prof1="Docente no asignado";
+            $curso1="---";
+            $entorno="---";
+            $ambiente="---";
         break;
     }
+        
 ?>
 <h1>
     Horario: <?=$dia_sel?>
@@ -28,11 +64,11 @@
         <th>Ambiente</th>
     </tr>
     <tr>
-        <td></td>
+        <td><?=$hora?></td>
         <td> <?=$prof1?> </td>
         <td> <?=$curso1?> </td>
-        <td></td>
-        <td></td>
+        <td><?=$entorno?></td>
+        <td><?=$ambiente?></td>
     </tr>
 </table>
 
